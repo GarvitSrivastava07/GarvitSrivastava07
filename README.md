@@ -1,8 +1,8 @@
 # 💫 About Me:
 
 ### 🔭 👨‍💻 I’m currently working on
-- Planning and executing multi-platform test suites across **VR headsets (Meta Quest/SteamVR)**, **PC/Console games**, and **web applications**.
-- Building comprehensive manual testing artifacts (Test Plans, RTMs, and Postman API test collections) to showcase on my GitHub portfolio.
+- Planning and executing multi-platform test suites across **Web Applications**, **Mobile Applications**, **PC & Console Games**, and **VR headsets (Meta Quest/SteamVR)**.
+- Building comprehensive manual testing artifacts (Test Plans, RTMs, and Postman API test collections).
 
 ### 👯 I’m looking to collaborate on
 - **Software products/applications, Open source games, AAA-Titles, VR indie projects, and Web applications** that need structured manual testing, exploratory testing, or bug triage.
@@ -13,8 +13,7 @@
 - Industry best practices for transitioning structured manual test suites into automated framework setups.
 
 ### 🌱 I’m currently learning
-- **VR & Spatial Computing QA:** Session-based testing protocols for motion sickness mitigation, frame-time optimization, and boundary/room-scale tracking.
-- **API & Backend Testing:** Advanced Postman scripting, JSON Schema validation, and complex SQL joins for database verification.
+- Automation & Scripting: Developing reliable cross-browser test suites and API validations using Playwright, focusing on locator strategies and reducing manual regression effort.
 
 ### 💬 Ask me about
 - **Game & Quality Assurance:** How to break game logic, reproduce edge-case collision bugs, and document clear steps to reproduce for developers.
